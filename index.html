@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>إنجليزي من الصفر</title>
+<meta name="theme-color" content="#170E2C">
+<meta name="description" content="كورس إنجليزي من الصفر بمواقف مصرية يومية: 93 درس، تسمع وتنطق وتكتب، وتتعلم من غلطاتك.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="إنجليزي">
+<link rel="stylesheet" href="fonts/cairo.css">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('efz-theme')||'dark';document.documentElement.setAttribute('data-theme',t);var tm=document.querySelector('meta[name="theme-color"]');if(tm)tm.setAttribute('content',t==='dark'?'#170E2C':'#F7F5FC');}catch(e){}</script>
+</head>
+<body>
+
+<!-- ===== WELCOME (first run only) ===== -->
+<section class="screen" id="screen-welcome">
+  <div class="welcome-body">
+    <div class="logo big"><img src="icons/logo-badge.png" alt=""></div>
+    <h1>أهلًا بيك في إنجليزي من الصفر</h1>
+    <p class="welcome-lead">6 مستويات، 93 درس، من أول ما تصحى لحد ما تنام. تسمع، وتنطق، وتكتب، وتتعلم من غلطاتك.</p>
+    <div class="welcome-choice">
+      <p class="welcome-q">ابدأ حسابك، أو كمّل كضيف</p>
+      <button class="btn-primary g-btn" id="w-google">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.06-1.4-.18-2.05H12v3.9h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.75 3-4.33 3-7.35z"/><path fill="#34A853" d="M12 22c2.7 0 4.96-.9 6.6-2.43l-3.2-2.5c-.9.6-2.05.95-3.4.95-2.6 0-4.8-1.76-5.6-4.12H3.1v2.58A10 10 0 0 0 12 22z"/><path fill="#FBBC05" d="M6.4 13.9a6 6 0 0 1 0-3.8V7.52H3.1a10 10 0 0 0 0 8.96z"/><path fill="#EA4335" d="M12 5.98c1.47 0 2.8.5 3.83 1.5l2.84-2.84A10 10 0 0 0 3.1 7.52l3.3 2.58C7.2 7.74 9.4 5.98 12 5.98z"/></svg>
+        <span>سجّل حسابك بجوجل</span>
+      </button>
+      <button class="btn-ghost" id="w-guest">كمّل كضيف</button>
+      <p class="login-note">بحساب جوجل، تقدمك يمشي معاك على أي موبايل. كضيف، تقدمك محفوظ على الموبايل ده بس.</p>
+      <p class="login-note warn" id="w-note"></p>
+    </div>
+    <button class="link-btn" id="w-test">اعرف مستواك</button>
+    <button class="link-btn" id="w-look">اتفرج على الكورس الأول</button>
+    <a class="link-btn" id="w-privacy" href="privacy/">الخصوصية</a>
+  </div>
+</section>
+
+<!-- ===== HOME ===== -->
+<section class="screen is-active" id="screen-home">
+  <button class="gear" data-go="settings" aria-label="الإعدادات">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7.5h8.5M18.5 7.5H20M4 16.5h3.5M13.5 16.5H20"/><circle cx="15.5" cy="7.5" r="2.4"/><circle cx="10.5" cy="16.5" r="2.4"/></svg>
+  </button>
+  <button class="theme-btn" id="theme-btn" aria-label="الشكل"></button>
+  <header class="app-head">
+    <div class="logo"><img src="icons/logo-badge.png" alt=""></div>
+    <h1>إنجليزي من الصفر</h1>
+    <p class="sub" id="home-lesson">المستوى الأول</p>
+    <p class="meta" id="home-meta">93 درس · 6 مستويات · 5 طرق عرض</p>
+  </header>
+
+  <button class="account-cta" id="account-cta" hidden>
+    <span class="account-cta-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.3"/><path d="M4.6 20c0-3.3 3.3-5.5 7.4-5.5s7.4 2.2 7.4 5.5"/></svg>
+    </span>
+    <span class="account-cta-txt">
+      <b>سجّل حسابك</b>
+      <small>تقدّمك يفضل معاك على أي موبايل، ومش بيضيع لو غيّرت الجهاز</small>
+    </span>
+    <span class="account-cta-go">إنشاء حساب</span>
+  </button>
+
+
+  <div class="hp-card" id="home-progress">
+    <div class="hp-top">
+      <span id="hp-label">&#160;</span>
+      <b id="hp-pct">0%</b>
+    </div>
+    <div class="hp-bar"><i id="hp-fill"></i></div>
+    <p class="hp-streak" id="hp-streak"></p>
+  </div>
+
+  <button class="chat-card" id="home-chat">
+    <span class="cc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+    <span class="cc-txt">
+      <b>تكلّم مع المدرّب</b>
+      <small>قول الجملة بصوتك، وأنا أصححلك بالمصري</small>
+    </span>
+    <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+  </button>
+
+  <div class="modes">
+    <button class="mode" data-go="zero">
+      <span class="mode-num">0</span>
+      <span class="mode-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M8 8.5h6M8 12h4M8 15.5h5"/></svg>
+      </span>
+      <span class="mode-txt">
+        <b>درس صفر: الحروف والقراءة</b>
+        <small>الأبجدية وأصواتها، وإزاي تقرا كلمة إنجليزي من أول مرة</small>
+      </span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+
+    <button class="mode" data-go="intro">
+      <span class="mode-num">1</span>
+      <span class="mode-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5a4 4 0 0 1 4 4v1a4 4 0 0 1-8 0v-1a4 4 0 0 1 4-4z"/><path d="M5 20.5a7 7 0 0 1 14 0"/></svg>
+      </span>
+      <span class="mode-txt">
+        <b>ابدأ تتكلم</b>
+        <small>تعرّف عن نفسك، وأسئلة أول لقاء وردودها</small>
+      </span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+
+    <button class="mode" data-go="levels">
+      <span class="mode-num">2</span>
+      <span class="mode-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M8 8h7M8 12h5"/></svg>
+      </span>
+      <span class="mode-txt">
+        <b>الكورس</b>
+        <small>المستويات، وكل مستوى فيه دروسه وأخطاؤه</small>
+      </span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+
+    <button class="mode" data-go="grammar">
+      <span class="mode-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M8 8h7M8 12h4"/></svg>
+      </span>
+      <span class="mode-txt">
+        <b>القواعد</b>
+        <small id="grammar-count-sub">قواعد قصيرة، بأمثلة من الدروس</small>
+      </span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+
+    <button class="mode test-cta" data-go="test">
+      <span class="mode-ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6a2 2 0 0 1 2 2v0a2 2 0 0 0 2 2h1v14H6V7h1a2 2 0 0 0 2-2v0a2 2 0 0 1 2-2z"/><path d="M9 12h6M9 16h4"/></svg>
+      </span>
+      <span class="mode-txt">
+        <b>اعرف مستواك</b>
+        <small>اختياري · 3 مراحل · 15 جملة</small>
+      </span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+  </div>
+
+  <div class="badges" id="home-badges" hidden></div>
+
+  <button class="voice-chip" id="home-voice" data-go="settings">الصوت</button>
+  <button id="install-btn" class="install">ضيفها على الشاشة الرئيسية</button>
+  <p class="install-hint" id="install-hint" hidden></p>
+  <button class="link-btn" id="home-feedback">قولنا رأيك</button>
+  <button class="link-btn account-chip" id="account-chip" hidden>الحساب</button>
+  <p class="foot">نسخة تجريبية · تشتغل من غير نت بعد أول فتح</p>
+</section>
+
+<!-- ===== MODE 3 : READ ===== -->
+<section class="screen" id="screen-read">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+    </button>
+    <span class="bar-title">صوت وكتابة</span>
+    <span class="counter" id="read-count"></span>
+  </div>
+
+  <div class="read-body">
+    <div class="read-card">
+      <p class="read-en" id="read-en" dir="ltr" lang="en"></p>
+      <p class="read-ar" id="read-ar"></p>
+    </div>
+  </div>
+
+  <div class="track"><div class="track-fill" id="read-fill"></div></div>
+
+  <div class="controls">
+    <button class="round ghost" id="read-prev" aria-label="اللي قبله">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+    </button>
+    <button class="round primary" id="read-play" aria-label="تشغيل"></button>
+    <button class="round ghost" id="read-next" aria-label="اللي بعده">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg>
+    </button>
+  </div>
+  <p class="hint">دوس على الجملة تسمعها من الأول</p>
+</section>
+
+<!-- ===== MODE 4 : DICTATION ===== -->
+<section class="screen" id="screen-dictation">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+    </button>
+    <span class="bar-title">إملاء</span>
+    <span class="counter" id="dict-count"></span>
+  </div>
+
+  <div class="dict-body">
+    <p class="dict-prompt">اسمع الجملة واكتبها</p>
+    <button class="speaker" id="dict-play" aria-label="اسمع الجملة">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 5.5 6.8 9H4a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h2.8l4.2 3.5a.8.8 0 0 0 1.3-.6V6.1a.8.8 0 0 0-1.3-.6z"/><path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+
+    <form id="dict-form" autocomplete="off">
+      <input id="dict-input" dir="ltr" lang="en" type="text" inputmode="text"
+             autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="اكتب اللي سمعته">
+      <button type="submit" id="dict-check">اتأكد</button>
+    </form>
+
+    <div class="feedback" id="dict-feedback" role="status" aria-live="polite"></div>
+    <button class="next-btn" id="dict-next" hidden>التالي</button>
+  </div>
+  <p class="score" id="dict-score"></p>
+</section>
+
+<!-- ===== MODE 2 : LISTEN ===== -->
+<section class="screen dark" id="screen-listen">
+  <button class="icon-btn on-dark listen-back" data-back aria-label="رجوع">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+  </button>
+
+  <div class="listen-head">
+    <b id="listen-title"></b>
+    <span id="listen-count"></span>
+  </div>
+
+  <div class="listen-body">
+    <div class="bars" id="bars" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <button class="big-play" id="listen-play" aria-label="تشغيل"></button>
+    <div class="dots" id="listen-dots" aria-hidden="true"></div>
+  </div>
+
+  <div class="listen-nav">
+    <button class="icon-btn on-dark" id="listen-prev" aria-label="اللي قبله">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+    </button>
+    <button class="icon-btn on-dark" id="listen-next" aria-label="اللي بعده">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg>
+    </button>
+  </div>
+</section>
+
+
+<!-- ===== BUILD SENTENCE ===== -->
+<section class="screen" id="screen-build">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title">ركّب الجملة</span>
+    <span class="counter" id="build-count"></span>
+  </div>
+  <p class="lead">رتّب الكلمات تبقى جملة كاملة</p>
+  <div class="build-body">
+    <p class="build-ar" id="build-ar"></p>
+    <div class="build-slots" id="build-slots"></div>
+    <div class="build-pool" id="build-pool"></div>
+    <div class="feedback" id="build-feedback" role="status" aria-live="polite"></div>
+    <button class="btn-ghost" id="build-skip">تخطي التمرين</button>
+  </div>
+</section>
+
+<!-- ===== MISTAKE ROUND ===== -->
+<section class="screen" id="screen-review">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title">راجع اللي غلطت فيه</span>
+    <span class="counter" id="rev-count"></span>
+  </div>
+  <p class="lead">الغلطات اللي عملتها في الدرس ده — جولة سريعة عليها</p>
+  <div class="rev-body">
+    <p class="rev-ar" id="rev-ar"></p>
+    <button class="speaker" id="rev-play" aria-label="اسمع الجملة"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 5.5 6.8 9H4a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h2.8l4.2 3.5a.8.8 0 0 0 1.3-.6V6.1a.8.8 0 0 0-1.3-.6z"/><path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    <form id="rev-form" autocomplete="off">
+      <input id="rev-input" dir="ltr" lang="en" type="text" inputmode="text"
+             autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="اكتب الجملة صح">
+      <button type="submit">اتأكد</button>
+    </form>
+    <div class="feedback" id="rev-feedback" role="status" aria-live="polite"></div>
+    <button class="next-btn" id="rev-next" hidden>التالي</button>
+  </div>
+</section>
+
+<!-- ===== LESSON DONE ===== -->
+<section class="screen" id="screen-done">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title" id="done-bar"></span>
+    <span class="counter"></span>
+  </div>
+  <div class="done-body">
+    <div class="done-check" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
+    </div>
+    <h2 id="done-title"></h2>
+    <p id="done-sub"></p>
+    <p class="done-stats" id="done-stats"></p>
+    <div class="done-result" id="done-result"></div>
+    <div class="done-learned" id="done-learned"></div>
+    <p class="done-streak" id="done-streak"></p>
+    <button class="btn-primary" id="done-next">الدرس اللي بعده</button>
+    <button class="btn-ghost" id="done-course">رجوع للكورس</button>
+
+  </div>
+</section>
+
+<!-- ===== PLACEMENT TEST ===== -->
+<section class="screen" id="screen-test">
+  <div class="bar">
+    <button class="icon-btn" id="test-back" aria-label="رجوع">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+    </button>
+    <span class="bar-title">اعرف مستواك</span>
+    <span class="counter" id="test-counter"></span>
+  </div>
+
+  <div class="test-view" id="test-intro">
+    <div class="test-hero">
+      <p class="test-kicker">اختياري · حوالي 5 دقايق</p>
+      <h2>اعرف مستواك فين بالظبط</h2>
+      <p class="test-lead">15 جملة في 3 مراحل، 5 في كل مرحلة. الاختبار بيمشي بالتدريج: بيبدأ من السهل، وكل جملة تجيبها صح بتطلعك مستوى فوق، وكل غلطة بترجّعك خطوة، لحد ما يستقر عند مستواك. مستواك بيظهر في النتيجة بس.</p>
+      <ul class="test-list">
+        <li><b>كتابة</b> — تسمع جملة إنجليزية وتكتبها</li>
+        <li><b>نطق</b> — تشوف جملة وتقراها بصوتك</li>
+        <li><b>سمع</b> — تسمع جملة وتختار معناها الصح من 4 اختيارات</li>
+      </ul>
+      <p class="lvl-note">مش عارف جملة؟ دوس «مش عارف» بدل ما تخمّن، ودي إجابة عادية.</p>
+      <p class="lvl-note">النتيجة: أقل من 35% مبتدئ · من 35 لـ 54 متوسط · من 55 لـ 71 فوق المتوسط · من 72 لـ 87 متقدم · 88 أو أكتر فوق المتقدم. ولو مرحلة واحدة جبت فيها أقل من 40%، المستوى ينزل درجة.</p>
+    </div>
+    <button class="btn-primary" id="test-start">يلا نبدأ</button>
+    <p class="hint">مرحلة النطق محتاجة مايك ونت. لو مش متاحين، هتقدر تكمّل من غيرها، ومش هتتحسب في النتيجة.</p>
+    <p class="hint">الاختبار بيبدأ صعب على الكل، وده طبيعي. مش مطلوب تجاوب صح عشان تكمّل.</p>
+  </div>
+
+  <div class="test-view" id="test-q" hidden>
+    <div class="q-head">
+      <span class="q-chip" id="q-section">قراءة</span>
+      <span class="q-level" id="q-level"></span>
+    </div>
+    <div class="stage-bar" id="stage-bar"><span class="sb on"></span><span class="sb"></span><span class="sb"></span></div>
+    <div class="q-body" id="q-body"></div>
+    <div class="q-foot">
+      <button class="btn-primary" id="q-next" disabled>التالي</button>
+    </div>
+  </div>
+
+  <div class="test-view" id="test-result" hidden>
+    <p class="test-kicker">نتيجتك</p>
+    <h2 class="res-pct" id="res-pct"></h2>
+    <p class="res-level" id="res-level"></p>
+    <p class="res-line" id="res-line"></p>
+    <div id="res-rows"></div>
+    <p class="res-go" id="res-go"></p>
+    <p class="res-note" id="res-note"></p>
+    <button class="btn-primary" id="res-start">ابدأ الدرس الأول</button>
+    <button class="btn-ghost" id="res-again">أعد الاختبار</button>
+  </div>
+
+  <div class="confirm" id="test-confirm" hidden>
+    <div class="confirm-card">
+      <p>هتخرج من الاختبار وهتخسر اللي عملته؟</p>
+      <button class="btn-primary" id="confirm-exit">اخرج من الاختبار</button>
+      <button class="btn-ghost" id="confirm-stay">إلغاء</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INTRO (تمهيد) ===== -->
+<section class="screen" id="screen-intro">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title">ابدأ تتكلم</span>
+    <span class="counter" id="intro-count"></span>
+  </div>
+  <p class="lead" id="intro-lead"></p>
+  <div class="intro-body" id="intro-body"></div>
+</section>
+
+<!-- ===== LEVELS ===== -->
+<section class="screen" id="screen-levels">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title">الكورس</span>
+    <span class="counter" id="levels-count"></span>
+  </div>
+  <p class="lead">اختار المستوى. كل مستوى فيه دروسه وقواعده وأخطاؤه لوحده.</p>
+  <div class="level-list" id="level-list"></div>
+</section>
+
+<!-- ===== COURSE ===== -->
+<section class="screen" id="screen-course">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title" id="course-title">المستوى الأول</span>
+    <span class="counter" id="course-count"></span>
+  </div>
+  <p class="lead" id="course-lead">دروس من يومك، من أول ما تصحى لحد ما تنام. اختار الدرس، وبعدها اختار الطريقة اللي تريحك: صوت بس، صوت وكتابة، أو إملاء.</p>
+
+  <button class="account-cta" id="account-cta2" hidden>
+    <span class="account-cta-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.3"/><path d="M4.6 20c0-3.3 3.3-5.5 7.4-5.5s7.4 2.2 7.4 5.5"/></svg>
+    </span>
+    <span class="account-cta-txt">
+      <b>سجّل حسابك</b>
+      <small>تقدّمك يفضل معاك على أي موبايل، ومش بيضيع لو غيّرت الجهاز</small>
+    </span>
+    <span class="account-cta-go">إنشاء حساب</span>
+  </button>
+  <div class="hp-card sm" id="course-progress">
+    <div class="hp-top"><span id="cp-label"></span><b id="cp-pct"></b></div>
+    <div class="hp-bar"><i id="cp-fill"></i></div>
+  </div>
+  <div class="level-links">
+    <button class="level-link" id="lv-mistakes">أخطاء المستوى <span class="badge" id="mk-count" hidden></span></button>
+    <button class="level-link" id="lv-review">مراجعة المستوى</button>
+  </div>
+  <button class="lt-entry" id="course-zero">
+    <span class="lt-entry-txt"><b>درس صفر: الحروف والقراءة</b><small>قبل الدرس الأول · الأبجدية وأصواتها</small></span>
+    <span class="lesson-go">›</span>
+  </button>
+  <button class="lt-entry" id="course-test">
+    <span class="lt-entry-txt"><b>امتحان نهاية المستوى</b><small id="course-test-sub">11 سؤال · محتاج 9 صح عشان المستوى يقفل</small></span>
+    <span class="lesson-go">›</span>
+  </button>
+  <div class="lesson-list" id="lesson-list"></div>
+</section>
+
+<!-- ===== LESSON ===== -->
+<section class="screen" id="screen-lesson">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title" id="ls-title">الدرس</span>
+    <span class="counter" id="ls-num"></span>
+  </div>
+  <p class="lead" id="ls-sub"></p>
+  <div class="trap-card grammar-card" id="ls-grammar"></div>
+  <div class="trap-card" id="ls-trap"></div>
+  <div class="modes">
+    <button class="mode" data-go="read" data-mode="read">
+      <span class="mode-num">1</span>
+      <span class="mode-txt"><b>صوت وكتابة</b><small>الكلمة بتتظلل وهي بتتقال</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="mode" data-go="listen" data-mode="listen">
+      <span class="mode-num">2</span>
+      <span class="mode-txt"><b>صوت بس</b><small>تسمع وإنت ماشي، من غير كتابة</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="mode" data-go="dictation" data-mode="dictation">
+      <span class="mode-num">3</span>
+      <span class="mode-txt"><b>إملاء</b><small>تسمع وتكتب، ولو غلط تعيد السماع</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="mode" data-go="build" data-mode="build">
+      <span class="mode-num">4</span>
+      <span class="mode-txt"><b>ركّب الجملة</b><small>ترتّب كلمات الدرس في جملة</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="mode" data-go="chat" data-mode="chat">
+      <span class="mode-num">5</span>
+      <span class="mode-txt"><b>محادثة</b><small>تقول الجملة بصوتك، وأنا أصححلك بالمصري</small></span>
+      <span class="chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></svg></span>
+    </button>
+  </div>
+  <p class="free-note">الخمس طرق اختيار حر: اختار اللي يريحك، ومش لازم تعملهم كلهم. لو مش عارف تبدأ بإيه، ابدأ بـ «صوت وكتابة».</p>
+  <p class="set-label">كلمات الدرس</p>
+  <div class="vocab-list" id="ls-vocab"></div>
+  <button class="btn-ghost" id="ls-next-lesson">الدرس اللي بعده</button>
+</section>
+
+<!-- ===== CHAT ===== -->
+<section class="screen" id="screen-chat">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title">محادثة</span>
+    <span class="counter" id="ch-count"></span>
+  </div>
+  <div class="chat-log" id="ch-log"></div>
+  <div class="chat-live" id="ch-live"></div>
+  <div class="chat-bar" id="ch-bar">
+    <button class="chat-mic" id="ch-mic" aria-label="اتكلم">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+    </button>
+    <p class="chat-hint" id="ch-hint">دوس على المايك وقول الجملة بالإنجليزي</p>
+    <div class="chat-type">
+      <input id="ch-input" type="text" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="أو اكتب إجابتك هنا">
+      <button class="chat-send" id="ch-send" type="button">ابعت</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TALK: open conversation ===== -->
+<section class="screen" id="screen-talk">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title">محادثة مع المدرّب</span>
+    <span class="counter" id="tk-count">مفتوحة</span>
+  </div>
+  <div class="chat-log" id="tk-log"></div>
+  <div class="chat-live" id="tk-live"></div>
+  <div class="tk-chips" id="tk-chips">
+    <button type="button" class="tk-chip" data-say="I finished lesson 3. Let's talk about my morning.">خلصت درس 3</button>
+    <button type="button" class="tk-chip" data-say="Let's talk about my day.">نتكلم عن يومي</button>
+    <button type="button" class="tk-chip" data-say="Let's talk about food and restaurants.">أكل ومطاعم</button>
+    <button type="button" class="tk-chip" data-say="I don't understand. Say it in a simpler way, please.">مش فاهم</button>
+    <button type="button" class="tk-chip" data-go="chat">تمرين 5 جمل</button>
+    <button type="button" class="tk-chip" id="tk-noupload" data-toggle-noupload="1">تمرين من غير رفع</button>
+  </div>
+  <div class="chat-bar" id="tk-bar">
+    <button class="chat-mic" id="tk-mic" aria-label="اتكلم">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+    </button>
+    <p class="chat-hint" id="tk-hint">اتكلم أو اكتب أي حاجة بالإنجليزي</p>
+    <div class="chat-type">
+      <input id="tk-input" type="text" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب أي حاجة">
+      <button class="chat-send" id="tk-send" type="button">ابعت</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GRAMMAR ===== -->
+<section class="screen" id="screen-grammar">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title" id="g-title">القواعد</span>
+    <span class="counter" id="g-count"></span>
+  </div>
+  <p class="lead" id="g-lead">قواعد الكورس كلها بالترتيب اللي بتظهر بيه في الدروس. كل مثال هنا جملة من درس، دوس عليه تسمعه.</p>
+  <div class="g-list" id="g-list"></div>
+</section>
+
+<!-- ===== MISTAKES ===== -->
+<section class="screen" id="screen-mistakes">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title" id="mk-title">أخطائي</span>
+    <span class="counter" id="mk-total"></span>
+  </div>
+  <div class="mk-list" id="mk-list"></div>
+</section>
+
+<!-- ===== FEEDBACK ===== -->
+<section class="screen" id="screen-feedback">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+    </button>
+    <span class="bar-title">قولنا رأيك</span>
+    <span class="counter"></span>
+  </div>
+  <p class="lead">رأيك بيفرق. مفيش اسم ولا رقم، وتقدر تكتب براحتك.</p>
+  <div class="fb-body">
+    <p class="set-label">الابلكيشن عاجبك؟</p>
+    <div class="fb-rate" id="fb-rate">
+      <button data-r="1">مش أوي</button>
+      <button data-r="2">عادي</button>
+      <button data-r="3">أوي</button>
+    </div>
+    <p class="set-label">أي حاجة تحب تقولها؟ (اختياري)</p>
+    <textarea id="fb-text" rows="4" placeholder="اكتب هنا"></textarea>
+    <button class="btn-primary" id="fb-send">ابعت</button>
+    <p class="fb-note" id="fb-note"></p>
+  </div>
+</section>
+
+<!-- ===== LEVEL TEST ===== -->
+<section class="screen" id="screen-leveltest">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title" id="lt-title">امتحان نهاية المستوى</span>
+    <span class="counter" id="lt-count"></span>
+  </div>
+  <div class="test-view" id="lt-q">
+    <div class="q-head">
+      <span class="q-chip" id="lt-kind">سمع</span>
+      <span class="q-level" id="lt-lvl"></span>
+    </div>
+    <div class="q-body" id="lt-body"></div>
+    <div class="q-foot">
+      <button class="btn-primary" id="lt-next" disabled>التالي</button>
+    </div>
+  </div>
+  <div class="test-view" id="lt-res" hidden>
+    <p class="test-kicker">نتيجة المستوى</p>
+    <h2 class="res-pct" id="lt-pct"></h2>
+    <p class="res-line" id="lt-line"></p>
+    <div id="lt-rows"></div>
+    <p class="res-note" id="lt-note"></p>
+    <div class="q-foot col">
+      <button class="btn-primary" id="lt-again">أعد الاختبار</button>
+      <button class="btn-ghost" id="lt-back-course">رجوع للكورس</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SETTINGS ===== -->
+<section class="screen" id="screen-zero">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title">درس صفر</span>
+    <span class="counter" id="zero-count"></span>
+  </div>
+  <p class="lead">قبل أي درس: الحروف وأصواتها، وإزاي تقرا كلمة إنجليزي أول مرة. دوس على أي حرف أو كلمة تسمعها.</p>
+  <div id="zero-body"></div>
+</section>
+
+<section class="screen" id="screen-lreview">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg></button>
+    <span class="bar-title" id="lr-title">مراجعة المستوى</span>
+    <span class="counter" id="lr-count"></span>
+  </div>
+  <p class="lead" id="lr-lead"></p>
+  <div id="lr-body"></div>
+</section>
+
+<section class="screen" id="screen-settings">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+    </button>
+    <span class="bar-title">الإعدادات</span>
+    <span class="counter"></span>
+  </div>
+
+  <div class="settings-body">
+    <p class="set-label">الشكل</p>
+    <button class="btn-ghost" id="set-theme">الشكل: فاتح</button>
+    <p class="set-label">صوت الدرس</p>
+    <div class="voice-list" id="voice-list"></div>
+    <p class="set-hint">دوس على أي صوت تسمع نموذج منه. اختيارك بيتحفظ ويفضل زي ما هو المرة الجاية.</p>
+    <p class="set-label">التقدم</p>
+    <button class="btn-ghost" id="set-reset">صفّر التقدم</button>
+    <p class="set-hint">بيمسح الدروس اللي خلصتها، ودرجات امتحانات المستويات، وأخطاءك، ويرجعك للدرس الأول. الصوت والشكل بيفضلوا زي ما هما.</p>
+    <p class="set-label">رأيك</p>
+    <button class="btn-ghost" id="set-feedback">قولنا رأيك</button>
+    <p class="set-hint">مفيش اسم ولا رقم. اكتب اللي تحبه في سطرين.</p>
+    <p class="set-hint" id="app-ver"></p>
+  </div>
+
+  <div class="confirm" id="reset-confirm" hidden>
+    <div class="confirm-card">
+      <p>هتمسح كل تقدمك: الدروس اللي خلصتها، ودرجات امتحانات المستويات، وأخطاءك. الخطوة دي مفيش رجوع فيها.</p>
+      <button class="btn-primary" id="reset-yes">أيوة، صفّر كل حاجة</button>
+      <button class="btn-ghost" id="reset-no">لا، رجعني</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACCOUNT ===== -->
+<section class="screen" id="screen-login">
+  <div class="bar">
+    <button class="icon-btn" data-back aria-label="رجوع">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6l6 6-6 6"/></svg>
+    </button>
+    <span class="bar-title">حسابك</span>
+    <span class="counter"></span>
+  </div>
+  <p class="lead">سجّل بحساب جوجل، وتقدمك يفضل معاك لو غيّرت الموبايل. مفيش حد تاني بيشوفه.</p>
+  <div class="login-body">
+    <div id="login-in">
+      <button class="btn-primary g-btn" id="login-google">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.06-1.4-.18-2.05H12v3.9h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.75 3-4.33 3-7.35z"/><path fill="#34A853" d="M12 22c2.7 0 4.96-.9 6.6-2.43l-3.2-2.5c-.9.6-2.05.95-3.4.95-2.6 0-4.8-1.76-5.6-4.12H3.1v2.58A10 10 0 0 0 12 22z"/><path fill="#FBBC05" d="M6.4 13.9a6 6 0 0 1 0-3.8V7.52H3.1a10 10 0 0 0 0 8.96z"/><path fill="#EA4335" d="M12 5.98c1.47 0 2.8.5 3.83 1.5l2.84-2.84A10 10 0 0 0 3.1 7.52l3.3 2.58C7.2 7.74 9.4 5.98 12 5.98z"/></svg>
+        <span>سجّل بحساب جوجل</span>
+      </button>
+      <button class="btn-ghost" id="login-skip">كمّل من غير أكونت</button>
+      <p class="login-note">من غير أكونت، تقدمك محفوظ على الموبايل ده بس.</p>
+    </div>
+    <div id="login-out" hidden>
+      <p class="login-who" id="login-who"></p>
+      <p class="login-note">تقدمك محفوظ على حسابك، وبيوصل معاك على أي موبايل تدخل منه.</p>
+      <button class="btn-ghost" id="login-out-btn">تسجيل الخروج</button>
+      <button class="link-btn danger" id="login-delete">امسح بياناتي</button>
+    </div>
+    <p class="login-note warn" id="login-note"></p>
+  </div>
+
+  <div class="confirm" id="delete-confirm" hidden>
+    <div class="confirm-card">
+      <p>هيتم مسح كل حاجة محفوظة عنك على السيرفر: تقدمك وأخطاءك وتقييمك. اللي على الموبايل بيفضل زي ما هو، ولو سجّلت دخول تاني من نفس الموبايل هيرجع يترفع من جديد. الخطوة دي مفيش رجوع فيها.</p>
+      <button class="btn-primary" id="delete-yes">أيوة، امسح بياناتي</button>
+      <button class="btn-ghost" id="delete-no">لا، رجعني</button>
+    </div>
+  </div>
+</section>
+
+<div class="confirm" id="leave-confirm" hidden>
+  <div class="confirm-card">
+    <p>لسه ماخلصتش الدرس. لو خرجت دلوقتي الدرس مش هيتحسب خلص.</p>
+    <button class="btn-primary" id="leave-yes">اخرج من الدرس</button>
+    <button class="btn-ghost" id="leave-no">كمّل الدرس</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="analytics.js"></script>
+<script src="update.js"></script>
+<script src="rec.js"></script>
+<script src="talk.js"></script>
+<script src="zerodata.js"></script>
+<script src="coursedata.js"></script>
+<script src="vocabdata.js"></script>
+<script src="introdata.js"></script>
+<script src="app.js"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
